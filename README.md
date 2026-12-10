@@ -7,7 +7,7 @@ Website CV pribadi bergaya ceria dan interaktif, dibuat untuk tugas mata kuliah 
 
 ## Deskripsi
 
-Satu halaman yang berisi Profile, About Me, Education, Skills, Experience, Projects, Certificates, dan Contact. Desain visual dirancang sendiri (tema krem, coral, oranye, kuning, dan navy dengan kartu bergaya stiker, latar bagian selang-seling polos dan bertekstur halus). AI Coding Agent berperan menerjemahkan desain dan konten ke kode HTML, CSS, dan JavaScript.
+Satu halaman yang berisikan pengenalan diri dan kompetensi.
 
 ## Fitur
 
@@ -45,26 +45,4 @@ personal-digital-cv/
 └── README.md
 ```
 
-## Menjalankan Secara Lokal
 
-Buka `index.html` langsung di browser, atau jalankan server lokal:
-
-```bash
-python -m http.server 8000
-# lalu buka http://localhost:8000
-```
-
-## Deploy ke Vercel
-
-1. Push repository ke GitHub (status **Public**).
-2. Di vercel.com pilih **Add New → Project**, lalu pilih repository ini.
-3. Framework Preset: **Other** (static). Tidak perlu build command.
-4. Klik **Deploy**.
-
-## Mengubah Konten
-
-Semua teks ada di `index.html`, warna dan font di bagian `:root` pada `style.css`. Gambar (foto, tangan, tablet) disimpan langsung di dalam `index.html` dalam bentuk base64, di bagian `<script>` paling bawah, jadi tidak ada file gambar terpisah.
-
-## Catatan
-
-Informasi yang dipublikasikan hanya data yang aman (tanpa alamat rumah, nomor identitas, atau data sensitif lainnya).
