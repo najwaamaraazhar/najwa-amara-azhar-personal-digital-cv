@@ -1,6 +1,6 @@
 # Personal Digital CV: Najwa Amara Azhar
 
-Website CV pribadi bergaya ceria dan interaktif, dibuat untuk tugas mata kuliah **Manajemen Jaringan Telekomunikasi** dengan metode **Vibe Coding** (pengembangan dibantu AI).
+Website CV  untuk tugas mata kuliah **Manajemen Jaringan Telekomunikasi** dengan metode **Vibe Coding**.
 
 - **Website:** *(https://najwa-amara-azhar-personal-digital.vercel.app)*
 - **Repository:** *(https://github.com/najwaamaraazhar/najwa-amara-azhar-personal-digital-cv)*
