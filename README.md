@@ -45,13 +45,24 @@ personal-digital-cv/
 └── README.md
 ```
 
-## Pratinjau lokal
+## Menjalankan Secara Lokal
 
-Jalankan perintah berikut dari direktori proyek, lalu buka `http://localhost:8000`.
+Buka `index.html` langsung di browser, atau jalankan server lokal:
 
-```sh
-node build.mjs
-python -m http.server 8000 --bind 127.0.0.1 --directory dist
+```bash
+python -m http.server 8000
+# lalu buka http://localhost:8000
 ```
+
+## Deploy ke Vercel
+
+1. Push repository ke GitHub (status **Public**).
+2. Di vercel.com pilih **Add New → Project**, lalu pilih repository ini.
+3. Framework Preset: **Other** (static). Tidak perlu build command.
+4. Klik **Deploy**.
+
+## Mengubah Konten
+
+Semua teks ada di `index.html`, warna dan font di bagian `:root` pada `style.css`. Gambar (foto, tangan, tablet) disimpan langsung di dalam `index.html` dalam bentuk base64, di bagian `<script>` paling bawah, jadi tidak ada file gambar terpisah.
 
 
