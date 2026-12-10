@@ -45,4 +45,13 @@ personal-digital-cv/
 └── README.md
 ```
 
+## Pratinjau lokal
+
+Jalankan perintah berikut dari direktori proyek, lalu buka `http://localhost:8000`.
+
+```sh
+node build.mjs
+python -m http.server 8000 --bind 127.0.0.1 --directory dist
+```
+
 
